@@ -1,6 +1,6 @@
-const STATIC_CACHE = 'milestone-static-v1.2.0';
-const PAGE_CACHE = 'milestone-pages-v1.2.0';
-const RUNTIME_CACHE = 'milestone-runtime-v1.2.0';
+const STATIC_CACHE = 'milestone-static-v1.2.1';
+const PAGE_CACHE = 'milestone-pages-v1.2.1';
+const RUNTIME_CACHE = 'milestone-runtime-v1.2.1';
 
 const PRECACHE_URLS = [
   '/',
@@ -116,6 +116,6 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (isCacheableAsset(requestUrl)) {
-    event.respondWith(staleWhileRevalidate(request, RUNTIME_CACHE));
+    event.respondWith(networkFirst(request, RUNTIME_CACHE));
   }
 });
