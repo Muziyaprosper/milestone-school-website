@@ -9,77 +9,36 @@ $activeNav = 'staff';
 require __DIR__ . '/../includes/header.php';
 ?>
     <!-- Hero Section -->
-    <section class="text-center mb-16">
+    <section class="mb-10 text-center" aria-labelledby="staff-page-heading">
       <div class="mb-4" data-aos="fade-up">
-        <span class="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-semibold">
+        <span class="inline-flex items-center rounded-full border border-primary/15 bg-white/90 px-5 py-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary shadow-soft">
           Our Team
         </span>
       </div>
-      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 bg-gradient-to-r from-primary via-teal-500 to-accent bg-clip-text text-transparent" data-aos="fade-up" data-aos-delay="100">
+      <h1 id="staff-page-heading" class="mb-5 text-4xl font-bold md:text-5xl lg:text-6xl bg-gradient-to-r from-primary via-teal-500 to-accent bg-clip-text text-transparent" data-aos="fade-up" data-aos-delay="100">
         Our Dedicated Staff
       </h1>
-      <p class="text-xl text-gray-600 max-w-3xl mx-auto italic" data-aos="fade-up" data-aos-delay="200">
-        At Milestone School, we believe that a great school is built on the strength of its people. Our dedicated team of educators and support staff work together to create a learning environment where every child feels valued, challenged, and inspired to reach their full potential.
-      </p>
-      <p class="text-lg text-gray-600 max-w-3xl mx-auto mt-4" data-aos="fade-up" data-aos-delay="300">
-        Each member of our staff embodies the school's motto <strong class="text-primary">"Humble Grooming for a Bright Future"</strong> by fostering excellence, discipline, and integrity in all that they do.
-      </p>
-    </section>
-
-    <section class="mb-20">
-      <div class="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
-        <div data-aos="fade-up" class="rounded-[2rem] border border-white/60 bg-white/90 p-8 shadow-soft backdrop-blur-sm md:p-10">
-          <span class="inline-flex items-center rounded-full bg-primary/10 px-4 py-2 text-sm font-semibold text-primary">
-            Meet the People Behind Milestone
-          </span>
-          <h2 class="mt-5 text-3xl font-bold text-gray-800 md:text-4xl">
-            Leadership, teaching, and support teams working together for every learner
-          </h2>
-          <p class="mt-5 text-lg leading-relaxed text-gray-700">
-            Our staff page highlights the people who shape daily school life, from strategic leadership and classroom teaching to specialist support and learner care.
-          </p>
-          <p class="mt-4 leading-relaxed text-gray-600">
-            Families can explore key profiles, understand the structure of the team, and see the breadth of experience that supports Milestone learners across every stage.
-          </p>
-        </div>
-
-        <div data-aos="fade-up" data-aos-delay="100" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-          <article class="rounded-3xl border border-white/60 bg-white/90 p-6 shadow-soft backdrop-blur-sm">
-            <div class="flex items-center gap-4">
-              <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-teal-500 text-white shadow-lg">
-                <i class="fas fa-user-tie text-xl"></i>
-              </div>
-              <div>
-                <p class="text-3xl font-bold text-gray-800">Leadership</p>
-                <p class="text-sm font-medium uppercase tracking-[0.2em] text-gray-500">Direction and school oversight</p>
-              </div>
-            </div>
-          </article>
-          <article class="rounded-3xl border border-white/60 bg-white/90 p-6 shadow-soft backdrop-blur-sm">
-            <div class="flex items-center gap-4">
-              <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-secondary to-orange-400 text-white shadow-lg">
-                <i class="fas fa-chalkboard-teacher text-xl"></i>
-              </div>
-              <div>
-                <p class="text-3xl font-bold text-gray-800">Teaching teams</p>
-                <p class="text-sm font-medium uppercase tracking-[0.2em] text-gray-500">Early learning to upper primary</p>
-              </div>
-            </div>
-          </article>
+      <div class="mx-auto max-w-3xl rounded-[2rem] border border-white/70 bg-white/85 px-6 py-7 shadow-soft backdrop-blur-sm md:px-10" data-aos="fade-up" data-aos-delay="200">
+        <p class="text-lg leading-relaxed text-gray-700 md:text-xl">
+          At Milestone School, we believe that a great school is built on the strength of its people. Our dedicated team of educators and support staff work together to create a learning environment where every child feels valued, challenged, and inspired to reach their full potential.
+        </p>
+        <div class="mx-auto mt-5 h-1 w-20 rounded-full bg-gradient-to-r from-primary to-accent" aria-hidden="true"></div>
+        <p class="mt-5 text-base leading-relaxed text-gray-600 md:text-lg">
+          Each member of our staff embodies the school's motto <strong class="font-semibold text-primary">"Humble Grooming for a Bright Future"</strong> by fostering excellence, discipline, and integrity in all that they do.
         </div>
       </div>
     </section>
 
 
     <!-- Director Section -->
-    <section class="mb-20">
-      <div id="dr-nene" class="max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+    <section class="mb-12">
+      <div id="dr-nene" class="max-w-4xl mx-auto">
         <a href="drnene" class="block focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-secondary rounded-2xl">
           <div class="group bg-gradient-to-br from-primary via-teal-500 to-accent text-white p-10 rounded-2xl shadow-hard transform transition-all duration-500 hover:-translate-y-2 hover:shadow-glow">
             <div class="flex flex-col md:flex-row items-center gap-8">
             <div class="relative">
                 <div class="absolute inset-0 bg-white/20 rounded-full blur-xl"></div>
-                <img src="assets/Dr. Nene Profile.jpg" alt="Photo of Dr Miranda Nene" class="relative w-40 h-40 rounded-full mx-auto border-4 border-white/30 object-cover group-hover:scale-105 transition-transform duration-300">
+                <img src="assets/Dr. Nene Profile.jpg" alt="Photo of Dr Miranda Nene" loading="eager" fetchpriority="high" decoding="async" class="relative w-40 h-40 rounded-full mx-auto border-4 border-white/30 object-cover group-hover:scale-105 transition-transform duration-300">
               </div>
               <div id="dr-nene" class="flex-1 text-center md:text-left">
                 <h2 class="text-3xl md:text-4xl font-bold mb-2">
@@ -97,7 +56,7 @@ require __DIR__ . '/../includes/header.php';
     </section>
 
     <!-- Leadership Team -->
-    <section class="mb-20">
+    <section class="mb-12">
       <div class="mb-8 text-center" data-aos="fade-up">
         <span class="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-semibold mb-4">
           Leadership
@@ -110,7 +69,7 @@ require __DIR__ . '/../includes/header.php';
         <div class="group relative bg-white rounded-2xl shadow-soft hover:shadow-hard text-center p-8 transform transition-all duration-500 hover:-translate-y-2 border border-gray-100" data-aos="fade-up" data-aos-delay="100">
           <div class="relative mb-6 w-40 h-40 mx-auto">
             <div class="absolute inset-0 bg-gradient-to-br from-primary to-teal-500 rounded-full blur-xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
-            <img alt="Teacher's Picture" src="assets/Mrs. Musonda.webp" class="relative w-40 h-40 rounded-full mx-auto border-4 border-primary/20 object-cover group-hover:scale-110 transition-transform duration-300">
+            <img alt="Mrs. A. T. Musonda" src="assets/Mrs. Musonda.webp" loading="eager" decoding="async" class="relative w-40 h-40 rounded-full mx-auto border-4 border-primary/20 object-cover group-hover:scale-110 transition-transform duration-300">
           </div>
           <h3 class="text-xl font-bold text-gray-800 mb-2">Mrs. A. T. Musonda</h3>
           <p class="text-primary font-semibold mb-3">Headteacher</p>
@@ -133,7 +92,7 @@ require __DIR__ . '/../includes/header.php';
   <div class="group bg-white rounded-2xl shadow-soft hover:shadow-hard text-center p-8 transform transition-all duration-500 hover:-translate-y-2 border border-gray-100" data-aos="fade-up" data-aos-delay="200">
     <div class="relative mb-6 w-40 h-40 mx-auto">
       <div class="absolute inset-0 bg-gradient-to-br from-secondary to-orange-400 rounded-full blur-xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
-      <img alt="Teacher's Picture" src="assets/Mrs. Mwiya.webp" class="relative mt-1 w-40 h-40 rounded-full mx-auto border-4 border-secondary/20 object-cover group-hover:scale-110 transition-transform duration-300">
+      <img alt="Mrs. Mwiya" src="assets/Mrs. Mwiya.webp" loading="eager" decoding="async" class="relative mt-1 w-40 h-40 rounded-full mx-auto border-4 border-secondary/20 object-cover group-hover:scale-110 transition-transform duration-300">
     </div>
     <h3 class="text-xl font-bold text-gray-800 mb-2">Mrs. Mwiya</h3>
     <p class="text-primary font-semibold mb-3">School Administrator</p>
